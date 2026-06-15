@@ -42,7 +42,7 @@ dashmap.workspace = true
 serde.workspace = true
 serde_json.workspace = true
 opentelemetry = { version = "0.31", features = ["metrics"] }
-opentelemetry_sdk = { version = "0.31", features = ["rt-tokio", "metrics"] }
+opentelemetry_sdk = { version = "0.32", features = ["rt-tokio", "metrics"] }
 opentelemetry-otlp = { version = "0.31", features = ["metrics", "grpc-tonic"] }
 uuid.workspace = true
 tower = { version = "0.5", features = ["limit", "load-shed", "timeout"] }
